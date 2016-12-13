@@ -1,7 +1,7 @@
 # Welcome!
 ###Command And Control System - Cooperation with LDS (Laser Detect Systems)
 
-![Project Logo](https://github.com/aryeko/CommandAndControlSystem-LDS/blob/master/Documents/Pictures/LDS%20logo.jpg)
+![Project Logo](https://github.com/aryeko/CommandAndControlSystem-LDS/blob/master/Documents/Pictures/LDS/LDS%20logo.jpg)
 
 LDS (Laser Detect Systems) is an Israeli company that was founded in 2004. The main duty of the company was developing explosives detectors to the military market.
 From 2010 the company brought to private hands.
@@ -12,6 +12,8 @@ The G-Scan is a laser gun that has the abilities to identify hazardous substance
 * Toxicants
 * Fake Alcohol
 * Illegal medicines
+
+<img src="https://github.com/aryeko/CommandAndControlSystem-LDS/blob/master/Documents/Pictures/LDS/G-scan.jpg" width="500" height="350" />
 
 ## Please visit our [live application]() - Soon
 
