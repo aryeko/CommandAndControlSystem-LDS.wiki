@@ -30,7 +30,7 @@ Please visit our wiki for further project info:
 
 ### [Team Page](https://github.com/aryeko/CommandAndControlSystem-LDS/wiki/team)
 | [Tomer Achdut](https://github.com/tomerach) |
-[Arye Kogan](https://github.com/aryeko)
+[Arye Kogan](https://github.com/aryeko) |
 
 ### Project Documents
 - [Project Idea]()
@@ -43,13 +43,14 @@ Please visit our wiki for further project info:
 ### Iteration Pages
 
 - [Iteration 1 - MVP](https://github.com/aryeko/CommandAndControlSystem-LDS/wiki/Iter-1)
-- [Iteration 2 - Events feature](https://github.com/aryeko/CommandAndControlSystem-LDS/wiki/Iter-2)
-- [Iteration 3 - Tasks feature](https://github.com/aryeko/CommandAndControlSystem-LDS/wiki/Iter-3)
-- [Iteration 4 - Extras](https://github.com/aryeko/CommandAndControlSystem-LDS/wiki/Iter-4)
-- [Iteration 4 - Extras](https://github.com/aryeko/CommandAndControlSystem-LDS/wiki/Iter-4)
-- [Iteration 4 - Extras](https://github.com/aryeko/CommandAndControlSystem-LDS/wiki/Iter-4)
-- [Iteration 4 - Extras](https://github.com/aryeko/CommandAndControlSystem-LDS/wiki/Iter-4)
-- [Iteration 4 - Extras](https://github.com/aryeko/CommandAndControlSystem-LDS/wiki/Iter-4)
+- [Iteration 2 - Server Side Establishment](https://github.com/aryeko/CommandAndControlSystem-LDS/wiki/Iter-2)
+- [Iteration 3 - Establish Wireless Infrastracture](https://github.com/aryeko/CommandAndControlSystem-LDS/wiki/Iter-3)
+- [Iteration 4 - Map Feature](https://github.com/aryeko/CommandAndControlSystem-LDS/wiki/Iter-4)
+- [Iteration 5 - Substances Combination Algorithm](https://github.com/aryeko/CommandAndControlSystem-LDS/wiki/Iter-5)
+- [Iteration 6 - Implementation](https://github.com/aryeko/CommandAndControlSystem-LDS/wiki/Iter-6)
+- [Iteration 7 - Extras](https://github.com/aryeko/CommandAndControlSystem-LDS/wiki/Iter-7)
+- [Iteration 8 - Extras](https://github.com/aryeko/CommandAndControlSystem-LDS/wiki/Iter-8)
+- [Iteration 9 - Extras](https://github.com/aryeko/CommandAndControlSystem-LDS/wiki/Iter-9)
 
 
 
