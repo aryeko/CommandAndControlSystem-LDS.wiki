@@ -1,0 +1,55 @@
+# Welcome!
+Command And Control System project - Cooperation with LDS (Laser Detect Systems) company
+
+![project logo (this one is taken from basecamp)]()
+
+LDS is an Israeli company that founded in 2004. the main duty of the company was developing explosives detectors to the military market.
+From 2010 the company brought to private hands.
+In 2014 the company launched their main product - the G-Scan.
+The G-Scan is a laser gun that has the abilities to identify hazardous substances like:
+[*] Explosives
+[*] Drugs
+[*] Toxicants
+[*] Fake Alcohol
+[*] Illegal medicines
+
+
+
+## Please visit our [live application](http://easyvol.azurewebsites.net/)
+
+[![Gitter](https://badges.gitter.im/tomerach/EasyVol-SWE-Project.svg)](https://gitter.im/tomerach/EasyVol-SWE-Project?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge)
+
+## [Issue Board]()
+
+## Disclaimer
+This project is developed as part of the requirements for our [final SE project](http://projects.jce.ac.il/moodle/) at the software engineering department - [Azrieli College of Engineering](http://www.jce.ac.il/), Jerusalem, Israel.
+
+Please visit our wiki for further project info: 
+
+### [User Manual](https://github.com/aryeko/CommandAndControlSystem-LDS/wiki/user-manual)
+
+### [Team Page](https://github.com/aryeko/CommandAndControlSystem-LDS/wiki/team)
+| [Tomer Achdut](https://github.com/tomerach) |
+[Arye Kogan](https://github.com/aryeko)
+
+### Project Documents
+- [Project Idea]()
+- [Project Proposal]() 
+- [Project Inception](https://github.com/aryeko/CommandAndControlSystem-LDS/wiki/inception)
+- [Software Requirements Specification](https://github.com/aryeko/CommandAndControlSystem-LDS/wiki/srs)
+- [Software Design Specification](https://github.com/aryeko/CommandAndControlSystem-LDS/wiki/sds)
+- [Organization official website](http://laser-detect.com/)
+
+### Iteration Pages
+
+- [Iteration 1 - MVP](https://github.com/aryeko/CommandAndControlSystem-LDS/wiki/Iter-1)
+- [Iteration 2 - Events feature](https://github.com/aryeko/CommandAndControlSystem-LDS/wiki/Iter-2)
+- [Iteration 3 - Tasks feature](https://github.com/aryeko/CommandAndControlSystem-LDS/wiki/Iter-3)
+- [Iteration 4 - Extras](https://github.com/aryeko/CommandAndControlSystem-LDS/wiki/Iter-4)
+- [Iteration 4 - Extras](https://github.com/aryeko/CommandAndControlSystem-LDS/wiki/Iter-4)
+- [Iteration 4 - Extras](https://github.com/aryeko/CommandAndControlSystem-LDS/wiki/Iter-4)
+- [Iteration 4 - Extras](https://github.com/aryeko/CommandAndControlSystem-LDS/wiki/Iter-4)
+- [Iteration 4 - Extras](https://github.com/aryeko/CommandAndControlSystem-LDS/wiki/Iter-4)
+
+
+
