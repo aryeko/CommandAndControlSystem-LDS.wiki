@@ -1,38 +1,32 @@
 # Welcome!
-Command And Control System project - Cooperation with LDS (Laser Detect Systems) company
+###Command And Control System project - Cooperation with LDS (Laser Detect Systems) company
 
-![project logo (this one is taken from basecamp)]()
+Project Logo
 
-LDS is an Israeli company that founded in 2004. the main duty of the company was developing explosives detectors to the military market.
+LDS (Laser Detect Systems) is an Israeli company that founded in 2004. The main duty of the company was developing explosives detectors to the military market.
 From 2010 the company brought to private hands.
 In 2014 the company launched their main product - the G-Scan.
 The G-Scan is a laser gun that has the abilities to identify hazardous substances like:
-[*] Explosives
-[*] Drugs
-[*] Toxicants
-[*] Fake Alcohol
-[*] Illegal medicines
+* Explosives
+* Drugs
+* Toxicants
+* Fake Alcohol
+* Illegal medicines
 
-
-
-## Please visit our [live application](http://easyvol.azurewebsites.net/)
-
-[![Gitter](https://badges.gitter.im/tomerach/EasyVol-SWE-Project.svg)](https://gitter.im/tomerach/EasyVol-SWE-Project?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge)
+## Please visit our [live application - Soon]()
 
 ## [Issue Board]()
 
 ## Disclaimer
-This project is developed as part of the requirements for our [final SE project](http://projects.jce.ac.il/moodle/) at the software engineering department - [Azrieli College of Engineering](http://www.jce.ac.il/), Jerusalem, Israel.
+This project is developed as part of the requirements for our [Final SE Project](http://projects.jce.ac.il/moodle/) at the software engineering department - [Azrieli College of Engineering](http://www.jce.ac.il/), Jerusalem, Israel.
 
-Please visit our wiki for further project info: 
+## [User Manual](https://github.com/aryeko/CommandAndControlSystem-LDS/wiki/user-manual)
 
-### [User Manual](https://github.com/aryeko/CommandAndControlSystem-LDS/wiki/user-manual)
+## [Team](https://github.com/aryeko/CommandAndControlSystem-LDS/wiki/team)
+* [Tomer Achdut](https://github.com/tomerach)
+* [Arye Kogan](https://github.com/aryeko)
 
-### [Team Page](https://github.com/aryeko/CommandAndControlSystem-LDS/wiki/team)
-| [Tomer Achdut](https://github.com/tomerach) |
-[Arye Kogan](https://github.com/aryeko) |
-
-### Project Documents
+## Project Documents
 - [Project Idea]()
 - [Project Proposal]() 
 - [Project Inception](https://github.com/aryeko/CommandAndControlSystem-LDS/wiki/inception)
@@ -40,17 +34,17 @@ Please visit our wiki for further project info:
 - [Software Design Specification](https://github.com/aryeko/CommandAndControlSystem-LDS/wiki/sds)
 - [Organization official website](http://laser-detect.com/)
 
-### Iteration Pages
+## Iteration Pages
 
 - [Iteration 1 - MVP](https://github.com/aryeko/CommandAndControlSystem-LDS/wiki/Iter-1)
 - [Iteration 2 - Server Side Establishment](https://github.com/aryeko/CommandAndControlSystem-LDS/wiki/Iter-2)
 - [Iteration 3 - Establish Wireless Infrastracture](https://github.com/aryeko/CommandAndControlSystem-LDS/wiki/Iter-3)
 - [Iteration 4 - Map Feature](https://github.com/aryeko/CommandAndControlSystem-LDS/wiki/Iter-4)
-- [Iteration 5 - Substances Combination Algorithm](https://github.com/aryeko/CommandAndControlSystem-LDS/wiki/Iter-5)
-- [Iteration 6 - Implementation](https://github.com/aryeko/CommandAndControlSystem-LDS/wiki/Iter-6)
-- [Iteration 7 - Extras](https://github.com/aryeko/CommandAndControlSystem-LDS/wiki/Iter-7)
-- [Iteration 8 - Extras](https://github.com/aryeko/CommandAndControlSystem-LDS/wiki/Iter-8)
-- [Iteration 9 - Extras](https://github.com/aryeko/CommandAndControlSystem-LDS/wiki/Iter-9)
+- [Iteration 5 - Substances Combination Algorithm Research](https://github.com/aryeko/CommandAndControlSystem-LDS/wiki/Iter-5)
+- [Iteration 6 - Prohibited Combination Feature](https://github.com/aryeko/CommandAndControlSystem-LDS/wiki/Iter-6)
+- [Iteration 7 - Location Receivers Integration](https://github.com/aryeko/CommandAndControlSystem-LDS/wiki/Iter-7)
+- [Iteration 8 - Trail & Track Source Substance](https://github.com/aryeko/CommandAndControlSystem-LDS/wiki/Iter-8)
+- [Iteration 9 - Source Substance Feature](https://github.com/aryeko/CommandAndControlSystem-LDS/wiki/Iter-9)
 
-
+##Please visit our [Wiki](https://github.com/aryeko/CommandAndControlSystem-LDS/wiki) for further info
 
