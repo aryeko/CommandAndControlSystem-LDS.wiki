@@ -15,9 +15,7 @@ The G-Scan is a laser gun that has the abilities to identify hazardous substance
 
 <img src="https://github.com/aryeko/CommandAndControlSystem-LDS/blob/master/Documents/Pictures/LDS/G-scan.jpg" width="500" height="350" />
 
-## Please visit our [live application]() - Soon
-
-## [Issue Board]()
+## [Issue Board](https://waffle.io/aryeko/CommandAndControlSystem-LDS)
 
 ## Disclaimer
 This project is developed as part of the requirements for our [Final SE Project](http://projects.jce.ac.il/moodle/) at the software engineering department - [Azrieli College of Engineering](http://www.jce.ac.il/), Jerusalem, Israel.
