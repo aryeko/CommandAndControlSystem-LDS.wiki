@@ -1,9 +1,9 @@
 # Welcome!
-###Command And Control System project - Cooperation with LDS (Laser Detect Systems) company
+###Command And Control System - Cooperation with LDS (Laser Detect Systems)
 
-Project Logo
+![Project Logo](https://github.com/aryeko/CommandAndControlSystem-LDS/blob/master/Documents/Pictures/LDS%20logo.jpg)
 
-LDS (Laser Detect Systems) is an Israeli company that founded in 2004. The main duty of the company was developing explosives detectors to the military market.
+LDS (Laser Detect Systems) is an Israeli company that was founded in 2004. The main duty of the company was developing explosives detectors to the military market.
 From 2010 the company brought to private hands.
 In 2014 the company launched their main product - the G-Scan.
 The G-Scan is a laser gun that has the abilities to identify hazardous substances like:
@@ -13,7 +13,7 @@ The G-Scan is a laser gun that has the abilities to identify hazardous substance
 * Fake Alcohol
 * Illegal medicines
 
-## Please visit our [live application - Soon]()
+## Please visit our [live application]() - Soon
 
 ## [Issue Board]()
 
@@ -27,8 +27,8 @@ This project is developed as part of the requirements for our [Final SE Project]
 * [Arye Kogan](https://github.com/aryeko)
 
 ## Project Documents
-- [Project Idea]()
-- [Project Proposal]() 
+- [Company Presentation](https://github.com/aryeko/CommandAndControlSystem-LDS/blob/master/Documents/Presentations/g-scan%20opening.pptx)
+- [Project Proposal](https://github.com/aryeko/CommandAndControlSystem-LDS/blob/master/Documents/propsal.pdf) 
 - [Project Inception](https://github.com/aryeko/CommandAndControlSystem-LDS/wiki/inception)
 - [Software Requirements Specification](https://github.com/aryeko/CommandAndControlSystem-LDS/wiki/srs)
 - [Software Design Specification](https://github.com/aryeko/CommandAndControlSystem-LDS/wiki/sds)
