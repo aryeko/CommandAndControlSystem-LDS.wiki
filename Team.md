@@ -2,9 +2,9 @@
 
 ## Team Members
 <a href="https://github.com/tomerach">
-<img src="https://github.com/tomerach/EasyVol-SWE-Project/blob/master/public/Docs/WebAppDocs/Pics/Team/Tomer.JPG" width="100" height="100">
+<img src="https://github.com/aryeko/CommandAndControlSystem-LDS/blob/master/Documents/Pictures/Team/Tomer.JPG" width="100" height="100">
 <a href="https://github.com/aryeko">
-<img src="https://github.com/tomerach/EasyVol-SWE-Project/blob/master/public/Docs/WebAppDocs/Pics/Team/Arye.jpg" alt="Scott Chacon" width="100" height="100">
+<img src="https://github.com/aryeko/CommandAndControlSystem-LDS/blob/master/Documents/Pictures/Team/Arye.jpg" alt="Scott Chacon" width="100" height="100">
 <sup></sup>
 
 ## Client
