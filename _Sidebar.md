@@ -1,5 +1,6 @@
 * [Home](https://github.com/aryeko/CommandAndControlSystem-LDS/wiki)
 * [Team](https://github.com/aryeko/CommandAndControlSystem-LDS/wiki/Team)
+* [Diary Log](https://github.com/aryeko/CommandAndControlSystem-LDS/wiki/Diary-Log)
 * Materials
   * [Inception](https://github.com/aryeko/CommandAndControlSystem-LDS/wiki/Inception)
   * [SRS](https://github.com/aryeko/CommandAndControlSystem-LDS/wiki/SRS)
