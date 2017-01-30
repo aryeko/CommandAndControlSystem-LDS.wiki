@@ -2,7 +2,7 @@
 * [Team](https://github.com/aryeko/CommandAndControlSystem-LDS/wiki/Team)
 * [Diary Log](https://github.com/aryeko/CommandAndControlSystem-LDS/wiki/Diary-Log)
 * Materials
-  * [Inception](https://github.com/aryeko/CommandAndControlSystem-LDS/wiki/Inception)
+  * [Proposal](https://github.com/aryeko/CommandAndControlSystem-LDS/wiki/Proposal)
   * [SRS](https://github.com/aryeko/CommandAndControlSystem-LDS/wiki/SRS)
   * [SDS](https://github.com/aryeko/CommandAndControlSystem-LDS/wiki/SDS)
 * Iterations
