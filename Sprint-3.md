@@ -5,7 +5,7 @@
 |**Goal**| **Details** |
 |-----------------------------------|-------------------------------|
 |Establish wireless software access point | Add to the control application the ability to start **secured** software access point |
-|Enable Wifi on the gun | Research and enable Wifi interface on the G-Scan gun |
+|Enable Wifi on the gun | Research and enable Wifi interface on the G-Scan gun **(Required capability is missing)** |
 |Establish "tiny server" on the gun | Establish Android "tiny server" on the G-Scan application in order to query for data stored on the gun|
 |Fix bugs | Fix bugs from previous sprint |
 
