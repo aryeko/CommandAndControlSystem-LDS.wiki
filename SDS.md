@@ -30,16 +30,11 @@ The SDS document is the guideline for the implementation of our product. This do
 * **<u>Client - Server architecture</U>**
 ![Loading...](https://github.com/aryeko/CommandAndControlSystem-LDS/blob/master/Documents/Diagrams/Sequence%20Diagrams/Client%20-%20Server%20Sequence%20Diagram.png)
 
-### Persistence
-* **<u>ERD Diagram</U>**
-![Loading...]()
-![Loading...]()
+### Persistence: ERD Diagram
+![Loading...](https://github.com/aryeko/CommandAndControlSystem-LDS/blob/master/Documents/Diagrams/ERD%20Diagram/ERD.PNG)
+![Loading...](https://github.com/aryeko/CommandAndControlSystem-LDS/blob/master/Documents/Diagrams/ERD%20Diagram/ERD%20part%202.PNG)
 
-### Non-functional Requirements
-
-### Initial Test Plan
-
-### Risk Management
+## Risk Management
 
 |   | Risk | Severity (1-5) | Response if risk will be realized |
 |---|------|----------------|-----------------------------------|
