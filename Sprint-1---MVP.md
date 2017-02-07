@@ -1,6 +1,6 @@
 # Sprint 1 - Minimum Viable Product
 
-## Iteration Goals
+## Sprint Goals
 
 |**Goal**| **Details** |
 |-----------------------------------|-------------------------------|
@@ -30,10 +30,10 @@ Points rate are assets by Fibonacci series between 1 and 8
 
 Master SCRUM, Team
 
-##Iteration Result:
+##Sprint Result:
 ### [Link to Release](https://github.com/aryeko/CommandAndControlSystem-LDS/releases/tag/MvpWithSoftAp)
 
-## WebApp Overview
+## Control application Overview
 * Control application - GUI <br/>
 
 ![Loading...](https://github.com/aryeko/CommandAndControlSystem-LDS/blob/MvpWithSoftAp/Documents/Pictures/App/MVP%20GUI.PNG)
@@ -74,10 +74,10 @@ At this stage all tests was based on GUI testing:
 
 |**Test**| **Expected result** | **Result** |
 |-------------------------|---------------------|---------------------|
-|Open control application | Application starts with map and buttons | Application started as expected |
-|Drag map | Map is dragged and all the other GUI objects stays at their place | Map dragged as expected |
-|Add detection | Double click on map will open "Add detection" form, after submitting the form marker will be added to the clicked location | Form opened  and marker added as expected |
-|Open marker detections form | Right click on the map will open "Marker detections" form | Form opened as expected |
+|Open control application | Application starts with map and buttons | **PASSED** - Application started as expected |
+|Drag map | Map is dragged and all the other GUI objects stays at their place | **PASSED** - Map dragged as expected |
+|Add detection | Double click on map will open "Add detection" form, after submitting the form marker will be added to the clicked location | **PASSED** - Form opened  and marker added as expected |
+|Open marker detections form | Right click on the map will open "Marker detections" form | **PASSED** - Form opened as expected |
 
 ## Client Feedback:
 On the end of this sprint we held a summary meeting with the client.<br/>
