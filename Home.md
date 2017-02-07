@@ -36,7 +36,7 @@ This project is developed as part of the requirements for our [Final SE Project]
 - [Software Design Specification](https://github.com/aryeko/CommandAndControlSystem-LDS/wiki/sds)
 - [Organization official website](http://laser-detect.com/)
 
-## Iteration Pages
+## Sprints pages
 - [Sprint 1 - MVP](https://github.com/aryeko/CommandAndControlSystem-LDS/wiki/Sprint-1---MVP)
 - [Sprint 2 - Server Side Establishment](https://github.com/aryeko/CommandAndControlSystem-LDS/wiki/Sprint-2)
 - [Sprint 3 - Establish Wireless Infrastracture](https://github.com/aryeko/CommandAndControlSystem-LDS/wiki/Sprint-3)
@@ -46,6 +46,4 @@ This project is developed as part of the requirements for our [Final SE Project]
 - [Sprint 7 - Location Receivers Integration](https://github.com/aryeko/CommandAndControlSystem-LDS/wiki/Sprint-7)
 - [Sprint 8 - Trail & Track Source Substance](https://github.com/aryeko/CommandAndControlSystem-LDS/wiki/Sprint-8)
 - [Sprint 9 - Source Substance Feature](https://github.com/aryeko/CommandAndControlSystem-LDS/wiki/Sprint-9)
-
-##Please visit our [Wiki](https://github.com/aryeko/CommandAndControlSystem-LDS/wiki) for further info
 
