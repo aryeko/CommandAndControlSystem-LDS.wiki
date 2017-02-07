@@ -6,7 +6,7 @@
   * [SRS](https://github.com/aryeko/CommandAndControlSystem-LDS/wiki/SRS)
   * [SDS](https://github.com/aryeko/CommandAndControlSystem-LDS/wiki/SDS)
 * Iterations
-  * [Sprint 1 - MVP](https://github.com/aryeko/CommandAndControlSystem-LDS/wiki/Iter-1)
+  * [Sprint 1 - MVP](https://github.com/aryeko/CommandAndControlSystem-LDS/wiki/Sprint-1---MVP)
   * [Sprint 2 - Server Side Establishment](https://github.com/aryeko/CommandAndControlSystem-LDS/wiki/Iter-2)
   * [Sprint 3 - Establish Wireless Infrastracture](https://github.com/aryeko/CommandAndControlSystem-LDS/wiki/Iter-3)
   * [Sprint 4 - Map Feature](https://github.com/aryeko/CommandAndControlSystem-LDS/wiki/Iter-4)
