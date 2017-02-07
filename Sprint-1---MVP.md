@@ -31,80 +31,66 @@ Points rate are assets by Fibonacci series between 1 and 8
 Master SCRUM, Team
 
 ##Iteration Result:
-### [Link to Deployment](http://easyvol.azurewebsites.net/)
+### [Link to Release](https://github.com/aryeko/CommandAndControlSystem-LDS/releases/tag/MvpWithSoftAp)
 
 ## WebApp Overview
-* Admin View <br/>
+* Control application - GUI <br/>
 
-![Loading...](https://github.com/tomerach/EasyVol-SWE-Project/blob/master/public/Docs/Project%20Docs/Iteration3Pics/AdminView.PNG)
+![Loading...](https://github.com/aryeko/CommandAndControlSystem-LDS/blob/MvpWithSoftAp/Documents/Pictures/App/MVP%20GUI.PNG)
 
-* Organization View <br/>
+* Control application - Add detection form <br/>
 
-![Loading...](https://github.com/tomerach/EasyVol-SWE-Project/blob/master/public/Docs/Project%20Docs/Iteration3Pics/OrganizationView.PNG)
+![Loading...](https://github.com/aryeko/CommandAndControlSystem-LDS/blob/master/Documents/Pictures/App/Add%20detection%20form.PNG)
 
-* The Matching Algorithm <br/>
+* Control application - Map with detection marker <br/>
 
-![Loading...](https://github.com/tomerach/EasyVol-SWE-Project/blob/master/public/Docs/Project%20Docs/Iteration3Pics/FindMatch.PNG)
+![Loading...](https://github.com/aryeko/CommandAndControlSystem-LDS/blob/master/Documents/Pictures/App/Map%20with%20pin.PNG)
 
-* Multiple mailing functionality (Available from Admin/Organization dashboards) <br/>
+* Control application - Marker detection view <br/>
 
-![Loading...](https://github.com/tomerach/EasyVol-SWE-Project/blob/master/public/Docs/Project%20Docs/Iteration3Pics/MultipleMailFunction.PNG)
-
-* Volunteer's form written by the organization <br/>
-
-![Loading...](https://github.com/tomerach/EasyVol-SWE-Project/blob/master/public/Docs/Project%20Docs/Iteration3Pics/FeedbackForm.PNG)
+![Loading...](https://github.com/aryeko/CommandAndControlSystem-LDS/blob/master/Documents/Pictures/App/Marker%20ditection%20form.PNG)
 
 ## Issue Management:
-* [Issue Board](https://huboard.com/tomerach/EasyVol-SWE-Project/#/)
-* [Iteration 3 Issues](https://github.com/tomerach/EasyVol-SWE-Project/issues)
-
-### Issues during Iteration 3: 
-![Loading...](https://github.com/tomerach/EasyVol-SWE-Project/blob/master/public/Docs/Project%20Docs/Huboard%20Pics/Iter2After.PNG)<br/>
-
-### Issues after Iteration 3:
-![Loading...](https://github.com/tomerach/EasyVol-SWE-Project/blob/master/public/Docs/Project%20Docs/Huboard%20Pics/Iter3After.PNG)<br/>
+* [Issue Board](https://waffle.io/aryeko/CommandAndControlSystem-LDS)
+* [Sprint 1 Issues](https://github.com/aryeko/CommandAndControlSystem-LDS/milestone/1?closed=1)
 
 ## Team Meetings
-Start-Iteration Meeting
+* Planned points for this sprint:
+ * Describe sprint plan to the client
+ * Split tasks between team members
+ * Build the wiki sprint structure <br/>
 
-Planned points for this iteration.
-* Split last tasks between team members.
-* Build the wiki iteration structure.
-* End-Iteration Meeting. <br/>
+* Weekly meetings:
+ * Work on mutual tasks
+ * Push & merge private work
 
-View iteration result.
-* Testing the iteration result and open issues on bugs.
-* Fixed the bugs that we found.
-* Re-write the iteration result wiki.
+* Sprint summary:
+ * Show the client our product and get inputs
+ * Open tasks\bugs relative to client inputs
+ * Conclusion for the next sprint
 
 ### Tests:
-All the features has been tested manually via GUI (All is GUI functionality):
-* BUGS from previous iteration - **Success**
-* Signin as organization with given username and password - **Success**
-* Signaling "Started volunteering" - **Success**
-* send an e-mail from Admin\Organization dashboard - **Success**
-* Find match to volunteer - **Success**
-* Assign volunteer to an organization - **Success** 
+At this stage all tests was based on GUI testing:
 
-### Code Review:
-* tomerach: [Commit comment](https://github.com/tomerach/EasyVol-SWE-Project/commit/ff1848dc0aaa9dd38f26e1ab5af5930843c405a3)
-* aryeko: [Commit comment](https://github.com/tomerach/EasyVol-SWE-Project/commit/7e6c9fa99fec11e652197037656bc63169e5ad04)
-* aryeko: [Commit comment](https://github.com/tomerach/EasyVol-SWE-Project/commit/904b499824bdd7fd0262ac944a9da2f8c876b53d)
-* amitayben:[Commit comment](https://github.com/tomerach/EasyVol-SWE-Project/commit/bfd90258909d12df5c7f0023c953c773cf9301ec)
- 
+|**Test**| **Expected result** | **Result** |
+|-------------------------|---------------------|---------------------|
+|Open control application | Application starts with map and buttons | Application started as expected |
+|Drag map | Map is dragged and all the other GUI objects stays at their place | Map dragged as expected |
+|Add detection | Double click on map will open "Add detection" form, after submitting the form marker will be added to the clicked location | Form opened  and marker added as expected |
+|Open marker detections form | Right click on the map will open "Marker detections" form | Form opened as expected |
 
 ## Client Feedback:
-On the end of this iteration we conducted a phone meeting with the client.<br/>
+On the end of this sprint we held a summary meeting with the client.<br/>
 The client is very satisfied from the result until now and the out-coming tasks.
 
 ### Finished until now:
 
-Until now we have finished 108 points out of the total of 126. The project is expected for be finish on time (4 Iterations),  No expectations of delay for now, all risks are being taking in an account.
+Until now we have finished 33 points. By now, the project is expected for be finish on time (9 sprint),  No expectations of delay for now, all risks are being taking in an account.
 
 ### Iteration Conclusion:
 
-* The matching algorithm is working great.
-* The planning of the iteration was quite good and had implemented well. 
+* The MVP is exactly match our client needs
+* The planning of the sprint was quite good and had implemented well. 
 
 ### Next iteration
-* [Iteration 4](https://github.com/tomerach/EasyVol-SWE-Project/wiki/Iter-4)
+* [Sprint 2 - Server side establishment](https://github.com/aryeko/CommandAndControlSystem-LDS/wiki/Sprint-2)
