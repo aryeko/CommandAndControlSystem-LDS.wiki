@@ -5,7 +5,7 @@
   * [Client's requirements](https://github.com/aryeko/CommandAndControlSystem-LDS/wiki/Client's requirements)
   * [Proposal](https://github.com/aryeko/CommandAndControlSystem-LDS/wiki/Proposal)
   * [SDS](https://github.com/aryeko/CommandAndControlSystem-LDS/wiki/SDS)
-* Iterations
+* Sprints
   * [Sprint 1 - MVP](https://github.com/aryeko/CommandAndControlSystem-LDS/wiki/Sprint-1---MVP)
   * [Sprint 2 - Server Side Establishment](https://github.com/aryeko/CommandAndControlSystem-LDS/wiki/Sprint-2)
   * [Sprint 3 - Establish Wireless Infrastracture](https://github.com/aryeko/CommandAndControlSystem-LDS/wiki/Sprint-3)
