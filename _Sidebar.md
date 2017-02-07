@@ -2,8 +2,8 @@
 * [Team](https://github.com/aryeko/CommandAndControlSystem-LDS/wiki/Team)
 * [Diary Log](https://github.com/aryeko/CommandAndControlSystem-LDS/wiki/Diary-Log)
 * Materials
+  * [Client's requirements](https://github.com/aryeko/CommandAndControlSystem-LDS/wiki/Client's requirements)
   * [Proposal](https://github.com/aryeko/CommandAndControlSystem-LDS/wiki/Proposal)
-  * [SRS](https://github.com/aryeko/CommandAndControlSystem-LDS/wiki/SRS)
   * [SDS](https://github.com/aryeko/CommandAndControlSystem-LDS/wiki/SDS)
 * Iterations
   * [Sprint 1 - MVP](https://github.com/aryeko/CommandAndControlSystem-LDS/wiki/Sprint-1---MVP)
