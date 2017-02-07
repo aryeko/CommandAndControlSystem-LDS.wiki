@@ -53,9 +53,9 @@ In order to test our server, we developed client mock for basic interaction with
 
 |**Test**| **Expected result** | **Result** |
 |-------------------------|---------------------|---------------------|
-|Send JSON object | Server is receiving, parsing and storing the data in the database | **PASSED** Server accepted the data as expected |
-|Send file | Server is receiving the file and storing it in the database | **PASSED** Server accepted the file as expected |
-|Sent wrong data format | Server declines the data and responding with an error message | **FAILED** Server crushed - opened a [bug](https://github.com/aryeko/CommandAndControlSystem-LDS/issues/32)  |
+|Send JSON object | Server is receiving, parsing and storing the data in the database | **PASSED** - Server accepted the data as expected |
+|Send file | Server is receiving the file and storing it in the database | **PASSED** - Server accepted the file as expected |
+|Sent wrong data format | Server declines the data and responding with an error message | **FAILED** - Server crushed - opened a [bug](https://github.com/aryeko/CommandAndControlSystem-LDS/issues/32)  |
 
 ## Client Feedback:
 On the end of this sprint we held a summary meeting with the client.<br/>
