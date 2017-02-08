@@ -30,9 +30,20 @@ Further more, the algorithm will use those patterns to pop an alert when a kind 
 ### **Deployment Diagram![Loading...](https://github.com/aryeko/CommandAndControlSystem-LDS/blob/master/Documents/Diagrams/UML%20Diagrams/Deployment%20Diagrams/DeploymentDiagram.png)**
 
 ### **Structure:** Class Diagrams
+* **<u>Control application class diagram</U>**
+![Loading...](https://github.com/aryeko/CommandAndControlSystem-LDS/blob/master/Documents/Diagrams/UML%20Diagrams/Class%20Diagrams/ControlApplicationClassDiagram.png)
+
 * **<u>Control application GUI - MVC & command design patterns</U>**
 <br>Concrete example on map "model view control"
 ![Loading...](https://github.com/aryeko/CommandAndControlSystem-LDS/blob/master/Documents/Diagrams/UML%20Diagrams/Class%20Diagrams/GUI%20Events%20UML.png)
+
+* **<u>Head Quarter Server</U>**
+<br>The main server that will centralize all the data from the field units
+![Loading...](https://github.com/aryeko/CommandAndControlSystem-LDS/blob/master/Documents/Diagrams/UML%20Diagrams/Class%20Diagrams/LdsServerClassDiagram.png)
+
+* **<u>G-Scan Tiny Server</U>**
+<br>The server on the G-Scan that will listen to GET requests and return the requested stored data from it's database
+![Loading...](https://github.com/aryeko/CommandAndControlSystem-LDS/blob/master/Documents/Diagrams/UML%20Diagrams/Class%20Diagrams/TinyServerClassDiagram.png)
 
 ### **Behaviour:** Sequence Diagrams
 * **<u>Control Application Loading process</U>**
