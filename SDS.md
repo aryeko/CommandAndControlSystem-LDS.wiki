@@ -11,17 +11,18 @@ The SDS document is the guideline for the implementation of our product. <br/>Th
 * To serve as a basis for the future software testing
 
 ### Main Product Features
-**1. <u>Connect to G-Scan guns via WiFi HotSpot</u>**<br>
-Implementing the feature that will enable the option of turn on an HotSpot from the field controller, connecting all the G-Scan guns in the surrounding area, and get JSON format logs from the gun when a detection occurred.
 
-**2. <u>Materials Coupling Algorithm</u>**<br>
-Implementing the feature that will pop a real time alert in the control application when two substances that might consider as "not dangerous", but a combination of them might trigger an explosive, are moving freely in the same radius.
+**1. <u>Create a geographical control application</u>**<br>
+Create a control application that will supply a friendly and comfortable GUI that will arrange the requested detectioned data from all the G-scans guns available. The application will provide an efficient algorithms for generating real time alerts and data mining.
 
-**3. <u>supervisioned Materials Algorithm</u>**<br>
-Implementing the feature that will allow a force (Police, Army, Interpol, etc..) to create a list of substances that they want to track and find their source distributor\laboratory. When a substance from the list detected, the suspect will tracked by the main unit using a GPS transmitter that has been attached to the him within the process. The GPS will transmit a location in real time that will update in the control application.
+**2. <u>Connect to G-Scan guns via WiFi HotSpot</u>**<br>
+Implementing the feature that will enable the option of turn on an HotSpot from the field controller, connecting all the G-Scan guns in the surrounding area, and get stored data from the gun when a detection occurred.
+
+**3. <u>Materials Coupling Algorithm</u>**<br>
+Implementing the feature that will pop a real time alert in the control application when few substances that might consider as "not dangerous" by themselves, but a combination of them might trigger an explosive, are moving freely in the same radius.
 
 **4. <u>Narco-trafficking Algorithm</u>**<br>
-Implementing the feature that will allow to cluster a specific substance (from the same laboratory) on the map, by some behavioral patterns of the substance (Ramen graphs, accuracy of a detection, etc..)
+Implementing the feature that will allow to cluster a specific substance (i.e. from the same manufacturer) on the map, by some behavioral patterns of the substance (Ramen graphs, accuracy of a detection, etc..).
 Further more, the algorithm will use those patterns to pop an alert when a kind of substance detected.
 
 ## UML Diagrams
