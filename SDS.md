@@ -18,17 +18,19 @@ The SDS document is the guideline for the implementation of our product. <br/>Th
 
 ## UML Diagrams
 
+### **Deployment Diagram![Loading...](https://github.com/aryeko/CommandAndControlSystem-LDS/blob/master/Documents/Diagrams/UML%20Diagrams/Deployment%20Diagrams/DeploymentDiagram.png)**
+
 ### **Structure:** Class Diagrams
 * **<u>Control application GUI - MVC & command design patterns</U>**
 <br>Concrete example on map "model view control"
-![Loading...](https://github.com/aryeko/CommandAndControlSystem-LDS/blob/master/Documents/Diagrams/Class%20Diagrams/GUI%20Events%20UML.png)
+![Loading...](https://github.com/aryeko/CommandAndControlSystem-LDS/blob/master/Documents/Diagrams/UML%20Diagrams/Class%20Diagrams/GUI%20Events%20UML.png)
 
 ### **Behaviour:** Sequence Diagrams
 * **<u>Control Application Loading process</U>**
-![Loading...](https://github.com/aryeko/CommandAndControlSystem-LDS/blob/master/Documents/Diagrams/Sequence%20Diagrams/Control%20Application%20Load%20Sequence%20Diagram.png)
+![Loading...](https://github.com/aryeko/CommandAndControlSystem-LDS/blob/master/Documents/Diagrams/UML%20Diagrams/Sequence%20Diagrams/Control%20Application%20Load%20Sequence%20Diagram.png)
 
 * **<u>Client - Server architecture</U>**
-![Loading...](https://github.com/aryeko/CommandAndControlSystem-LDS/blob/master/Documents/Diagrams/Sequence%20Diagrams/Client%20-%20Server%20Sequence%20Diagram.png)
+![Loading...](https://github.com/aryeko/CommandAndControlSystem-LDS/blob/master/Documents/Diagrams/UML%20Diagrams/Sequence%20Diagrams/Client%20-%20Server%20Sequence%20Diagram.png)
 
 ### **Persistence:** ERD Diagram
 ![Loading...](https://github.com/aryeko/CommandAndControlSystem-LDS/blob/master/Documents/Diagrams/ERD%20Diagram/ERD.PNG)
