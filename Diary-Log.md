@@ -9,25 +9,25 @@
 
 * <b>Team meeting</b>
 
- * We had processed the data and decided to suggest this project 
+ * We've processed the data and decided to suggest this project 
 
 ###<u>27/09/2016:</U>
 
-* <b>First meeting with Radel</b>
+* <b>First meeting with our academic guide - Dr. Radel Ben-Av</b>
 
- * We showed to Radel our project's concept and got his approval to run the project
+ * We've showed Radel our project's concept and got his approval to run the project
 
 ###<u>13/11/2016:</U>
 
 * <b>Team meeting</b>
 
- * We chose what features we want to implement and we formulated a tiny proposal
+ * We've chose the features we want to implement and we formulated a tiny proposal
 
 ###<u>20/11/2016:</U>
 
-* <b>Meeting with Radel</b>
+* <b>Meeting with our academic guide - Dr. Radel Ben-Av</b>
 
- * We showed to Radel our tiny proposal and we got instructions to projects proposal
+ * We've showed Radel our tiny proposal and got instructions and anecdotes for continuing our project's proposal
 
 ###<u>27/11/2016:</U>
 
@@ -53,7 +53,7 @@
 
 * <b>Sprint #1 - Starting meeting</b>
 
- * Describe sprint plan to the client
+ * Describe sprint's plans to the client
  * Split sprint's tasks
 
 * <b>Working meeting</b>
@@ -98,7 +98,7 @@
 
 * <b>Sprint #2 - Starting meeting</b>
 
- * Describe sprint plan to the client
+ * Describe sprint's plans to the client
  * Split sprint's tasks
 
 * <b>Working meeting</b>
@@ -127,8 +127,8 @@
 
 * <b>Sprint #2 - Summary meeting</b>
 
- * Showed to the client sprint's product
- * Opened tasks\bugs relative to client inputs
+ * We've showed the client the sprint's product
+ * Opened tasks\bugs relative to client's inputs
  * Got conclusions for the next sprint
 
 ***
@@ -137,7 +137,7 @@
 
 * <b>Sprint #3 - Starting meeting</b>
 
- * Describe sprint plan to the client
+ * Describe sprint's plans to the client
  * Split sprint's tasks
 
 * <b>Working meeting</b>
@@ -152,9 +152,9 @@
 
 ###<u>29/01/2017:</U>
 
-* <b>Meeting with Radel</b>
+* <b>Meeting with our academic guide - Dr. Radel Ben-Av</b>
 
- * We showed to Radel our prototype and got his inputs
+ * We've showed Radel our prototype and got his inputs
 
 * <b>Working meeting</b>
 
@@ -188,7 +188,7 @@
 
 * <b>Sprint #3 - Summary meeting</b>
 
- * Showed to the client sprint's product
+ * We've Showed the client the sprint's product
  * Opened tasks\bugs relative to client inputs
  * Got conclusions for the next sprint
 
