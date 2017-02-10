@@ -28,7 +28,7 @@ Further more, the algorithm will use those patterns to pop an alert when a kind 
 ## Use Case Diagrams
 
 * **<u>System's big picture<U\>**<br\>
-![Loading...](https://github.com/aryeko/CommandAndControlSystem-LDS/blob/3582b55efc3828ef5de9c2e024fbd8fbf01b2f23/Documents/Diagrams/Use%20Cases/Project's%20big%20picture.png)
+![Loading...](https://github.com/aryeko/CommandAndControlSystem-LDS/blob/master/Documents/Diagrams/Use%20Cases/Project's%20big%20picture.png)
 
 * **<u>Field unit use case<U\>**
 ![Loading...](https://github.com/aryeko/CommandAndControlSystem-LDS/blob/3582b55efc3828ef5de9c2e024fbd8fbf01b2f23/Documents/Diagrams/Use%20Cases/Project's%20main%20UC.png)
