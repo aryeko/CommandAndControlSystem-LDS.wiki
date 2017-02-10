@@ -27,8 +27,10 @@ Further more, the algorithm will use those patterns to pop an alert when a kind 
 
 ## Use Case Diagrams
 
-* **<u>System's big picture<U\>**<br\>
+* **<u>System's big picture<U\>**
+<p align="center">
 ![Loading...](https://github.com/aryeko/CommandAndControlSystem-LDS/blob/master/Documents/Diagrams/Use%20Cases/Project's%20big%20picture.png)
+<p\>
 
 * **<u>Field unit use case<U\>**
 ![Loading...](https://github.com/aryeko/CommandAndControlSystem-LDS/blob/3582b55efc3828ef5de9c2e024fbd8fbf01b2f23/Documents/Diagrams/Use%20Cases/Project's%20main%20UC.png)
@@ -51,8 +53,9 @@ Further more, the algorithm will use those patterns to pop an alert when a kind 
 
 * **<u>G-Scan Tiny Server</U>**
 <br>The server on the G-Scan that will listen to GET requests and return the requested stored data from it's database
-
+<p align="center">
 ![Loading...](https://github.com/aryeko/CommandAndControlSystem-LDS/blob/master/Documents/Diagrams/UML%20Diagrams/Class%20Diagrams/TinyServerClassDiagram.png)
+<p\>
 
 ### **Behaviour:** Sequence Diagrams
 * **<u>Control Application Loading process</U>**
@@ -62,8 +65,10 @@ Further more, the algorithm will use those patterns to pop an alert when a kind 
 ![Loading...](https://github.com/aryeko/CommandAndControlSystem-LDS/blob/master/Documents/Diagrams/UML%20Diagrams/Sequence%20Diagrams/Client%20-%20Server%20Sequence%20Diagram.png)
 
 ### **Persistence:** ERD Diagram
+<p align="center">
 ![Loading...](https://github.com/aryeko/CommandAndControlSystem-LDS/blob/master/Documents/Diagrams/ERD%20Diagram/ERD.PNG)
 ![Loading...](https://github.com/aryeko/CommandAndControlSystem-LDS/blob/master/Documents/Diagrams/ERD%20Diagram/ERD%20part%202.PNG)
+<p\>
 
 ## Risk Management
 
