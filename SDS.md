@@ -10,7 +10,7 @@ The SDS document is the guideline for the implementation of our product. <br/>Th
 * To set an anchor for the correctness of our functional implementation.
 * To serve as a basis for the future software testing
 
-### Main Product Features
+## Main Product Features
 
 **1. <u>Create a geographical control application</u>**<br>
 Create a control application that will supply a friendly and comfortable GUI that will arrange the requested detectioned data from all the G-scans guns available. The application will provide an efficient algorithms for generating real time alerts and data mining.
@@ -24,6 +24,14 @@ Implementing the feature that will pop a real time alert in the control applicat
 **4. <u>Narco-trafficking Algorithm</u>**<br>
 Implementing the feature that will allow to cluster a specific substance (i.e. from the same manufacturer) on the map, by some behavioral patterns of the substance (Ramen graphs, accuracy of a detection, etc..).
 Further more, the algorithm will use those patterns to pop an alert when a kind of substance detected.
+
+## Use Case Diagrams
+
+* **<u>System's big picture<U\>**<br\>
+![Loading...](https://github.com/aryeko/CommandAndControlSystem-LDS/blob/3582b55efc3828ef5de9c2e024fbd8fbf01b2f23/Documents/Diagrams/Use%20Cases/Project's%20big%20picture.png)
+
+* **<u>Field unit use case<U\>**
+![Loading...](https://github.com/aryeko/CommandAndControlSystem-LDS/blob/3582b55efc3828ef5de9c2e024fbd8fbf01b2f23/Documents/Diagrams/Use%20Cases/Project's%20main%20UC.png)
 
 ## UML Diagrams
 
