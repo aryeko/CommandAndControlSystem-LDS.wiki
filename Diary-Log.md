@@ -1,19 +1,197 @@
-**********13/09/2016**********
+#Project's diary log:
+###<u>13/09/2016:</U>
 
-First meeting with the client
+* <b>First meeting with the client</b>
 
-**********13/09/2016**********
+ * Meeting with L.D.S's representatives that had presented their G-Scan and described their needs.
 
-First meeting with the client
+###<u>20/09/2016:</U>
 
-**********13/09/2016**********
+* <b>Team meeting</b>
 
-First meeting with the client
+ * We had processed the data and decided to suggest this project 
 
-**********13/09/2016**********
+###<u>27/09/2016:</U>
 
-First meeting with the client
+* <b>First meeting with Radel</b>
 
-**********13/09/2016**********
+ * We showed to Radel our project's concept and got his approval to run the project
 
-First meeting with the client
+###<u>13/11/2016:</U>
+
+* <b>Team meeting</b>
+
+ * We chose what features we want to implement and we formulated a tiny proposal
+
+###<u>20/11/2016:</U>
+
+* <b>Meeting with Radel</b>
+
+ * We showed to Radel our tiny proposal and we got instructions to projects proposal
+
+###<u>27/11/2016:</U>
+
+* <b>Team meeting</b>
+
+ * Project's proposal meeting
+
+###<u>01/12/2016:</U>
+
+* <b>Team meeting</b>
+
+ * Project's proposal meeting - Sprint's design
+
+###<u>04/12/2016:</U>
+
+* <b>Team meeting</b>
+
+ * Project's proposal submission day - fine tuning
+
+***
+
+###<u>11/12/2016:</U>
+
+* <b>Sprint #1 - Starting meeting</b>
+
+ * Describe sprint plan to the client
+ * Split sprint's tasks
+
+* <b>Working meeting</b>
+
+ * Worked on sprint's tasks
+
+###<u>13/12/2016:</U>
+
+* <b>Working meeting</b>
+
+ * Worked on sprint's tasks
+
+###<u>19/12/2016:</U>
+
+* <b>Working meeting</b>
+
+ * Worked on sprint's tasks
+
+###<u>23/12/2016:</U>
+
+* <b>Working meeting</b>
+
+ * Worked on sprint's tasks
+
+###<u>25/12/2016:</U>
+
+* <b>Working meeting</b>
+
+ * Worked on sprint's tasks
+
+###<u>29/12/2016:</U>
+
+* <b>Sprint #1 - Summary meeting</b>
+
+ * Showed to the client sprint's product
+ * Opened tasks\bugs relative to client inputs
+ * Got conclusions for the next sprint
+
+***
+
+###<u>01/01/2017:</U>
+
+* <b>Sprint #2 - Starting meeting</b>
+
+ * Describe sprint plan to the client
+ * Split sprint's tasks
+
+* <b>Working meeting</b>
+
+ * Worked on sprint's tasks
+
+###<u>08/01/2017:</U>
+
+* <b>Working meeting</b>
+
+ * Worked on sprint's tasks
+
+###<u>12/01/2017:</U>
+
+* <b>Working meeting</b>
+
+ * Worked on sprint's tasks
+
+###<u>16/01/2017:</U>
+
+* <b>Working meeting</b>
+
+ * Worked on sprint's tasks
+
+###<u>19/01/2017:</U>
+
+* <b>Sprint #2 - Summary meeting</b>
+
+ * Showed to the client sprint's product
+ * Opened tasks\bugs relative to client inputs
+ * Got conclusions for the next sprint
+
+***
+
+###<u>22/01/2017:</U>
+
+* <b>Sprint #3 - Starting meeting</b>
+
+ * Describe sprint plan to the client
+ * Split sprint's tasks
+
+* <b>Working meeting</b>
+
+ * Worked on sprint's tasks
+
+###<u>28/01/2017:</U>
+
+* <b>Working meeting</b>
+
+ * Worked mainly on database design
+
+###<u>29/01/2017:</U>
+
+* <b>Meeting with Radel</b>
+
+ * We showed to Radel our prototype and got his inputs
+
+* <b>Working meeting</b>
+
+ * Worked on sprint's tasks
+
+###<u>30/02/2017:</U>
+
+* <b>Working meeting</b>
+
+ * Worked on sprint's tasks
+
+###<u>05/02/2017:</U>
+
+* <b>Working meeting</b>
+
+ * Worked on sprint's tasks
+
+###<u>07/02/2017:</U>
+
+* <b>Working meeting</b>
+
+ * Worked mainly on prototype documentation
+
+###<u>08/02/2017:</U>
+
+* <b>Working meeting</b>
+
+ * Worked mainly on prototype documentation
+
+###<u>10/02/2017:</U>
+
+* <b>Sprint #3 - Summary meeting</b>
+
+ * Showed to the client sprint's product
+ * Opened tasks\bugs relative to client inputs
+ * Got conclusions for the next sprint
+
+* <b>Working meeting</b>
+
+ * Worked mainly on prototype documentation
