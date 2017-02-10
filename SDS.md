@@ -51,6 +51,7 @@ Further more, the algorithm will use those patterns to pop an alert when a kind 
 
 * **<u>G-Scan Tiny Server</U>**
 <br>The server on the G-Scan that will listen to GET requests and return the requested stored data from it's database
+
 ![Loading...](https://github.com/aryeko/CommandAndControlSystem-LDS/blob/master/Documents/Diagrams/UML%20Diagrams/Class%20Diagrams/TinyServerClassDiagram.png)
 
 ### **Behaviour:** Sequence Diagrams
