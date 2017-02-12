@@ -195,3 +195,16 @@
 * <b>Working meeting</b>
 
  * Worked mainly on prototype documentation
+ 
+***
+
+### <u>12/02/2017:</U>
+
+* <b>Sprint #4 - Starting meeting</b>
+
+ * Describe sprint's plans to the client
+ * Split sprint's tasks
+
+* <b>Working meeting</b>
+
+ * Worked on sprint's tasks
