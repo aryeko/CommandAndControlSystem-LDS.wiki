@@ -208,3 +208,9 @@
 * <b>Working meeting</b>
 
  * Worked on sprint's tasks
+
+### <u>20/02/2017:</U>
+
+* <b>Working meeting</b>
+
+ * Moved our DB to mongo DB and added the basic DB API
