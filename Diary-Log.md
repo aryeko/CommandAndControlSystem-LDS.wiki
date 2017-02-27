@@ -214,3 +214,9 @@
 * <b>Working meeting</b>
 
  * Moved our DB to mongo DB and added the basic DB API
+
+### <u>27/02/2017:</U>
+
+* <b>Working meeting</b>
+
+ * Added GUI functionallity and user authentication
