@@ -220,3 +220,9 @@
 * <b>Working meeting</b>
 
  * Added GUI functionallity and user authentication
+ 
+### <u>06/03/2017:</U>
+
+* <b>Working meeting</b>
+
+ * Moved our server to Flask and added more GUI functionallity
