@@ -226,3 +226,21 @@
 * <b>Working meeting</b>
 
  * Moved our server to Flask and added more GUI functionallity
+
+### <u>12/03/2017:</U>
+
+* <b>Sprint #4 - Summary meeting</b>
+
+ * We've updated the client with the recent changes
+ * Showed the client sprint's product
+ * Got conclusions for the next sprint
+
+***
+
+### <u>12/03/2017:</U>
+
+* <b>Sprint #5 - Starting meeting</b>
+
+ * Defined sprint's goal and tasks
+ * Presented sprint's plans to the client
+ * Split sprint's tasks
