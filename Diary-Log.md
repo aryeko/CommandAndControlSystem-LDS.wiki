@@ -244,3 +244,9 @@
  * Defined sprint's goal and tasks
  * Presented sprint's plans to the client
  * Split sprint's tasks
+
+### <u>13/03/2017:</U>
+
+* <b>Working meeting</b>
+
+ * Improved security
