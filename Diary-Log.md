@@ -250,3 +250,9 @@
 * <b>Working meeting</b>
 
  * Improved security
+ 
+### <u>20/03/2017:</U>
+
+* <b>Working meeting</b>
+
+ * Added secured authentication to client side
