@@ -256,3 +256,9 @@
 * <b>Working meeting</b>
 
  * Added secured authentication to client side
+ 
+### <u>27/03/2017:</U>
+
+* <b>Working meeting</b>
+
+ * Added REST API using Flask
