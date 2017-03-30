@@ -262,3 +262,13 @@
 * <b>Working meeting</b>
 
  * Added REST API using Flask
+ 
+### <u>30/03/2017:</U>
+
+* <b>Sprint #5 - Summary meeting</b>
+
+ * We've updated the client with the progress
+ * Showed the client sprint's product
+ * Got conclusions for the next sprint
+
+***
