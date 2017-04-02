@@ -272,3 +272,11 @@
  * Got conclusions for the next sprint
 
 ***
+
+### <u>12/03/2017:</U>
+
+* <b>Sprint #6 - Starting meeting</b>
+
+ * Defined sprint's goal and tasks
+ * Presented sprint's plans to the client
+ * Split sprint's tasks
