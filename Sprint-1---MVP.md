@@ -30,7 +30,7 @@ Points rate are assets by Fibonacci series between 1 and 8
 
 Master SCRUM, Team
 
-##Sprint Result:
+## Sprint Result:
 ### [Link to Release](https://github.com/aryeko/CommandAndControlSystem-LDS/releases/tag/MvpWithSoftAp)
 
 ## Control application Overview
