@@ -2,7 +2,7 @@
 * [Team](https://github.com/aryeko/CommandAndControlSystem-LDS/wiki/Team)
 * [Diary Log](https://github.com/aryeko/CommandAndControlSystem-LDS/wiki/Diary-Log)
 * Materials
-  * [Client's-requirements](https://github.com/aryeko/CommandAndControlSystem-LDS/wiki/Client's-requirements)
+  * [Client's requirements](https://github.com/aryeko/CommandAndControlSystem-LDS/wiki/Client's-requirements)
   * [Proposal](https://github.com/aryeko/CommandAndControlSystem-LDS/wiki/Proposal)
   * [SDS](https://github.com/aryeko/CommandAndControlSystem-LDS/wiki/SDS)
 * Sprints
