@@ -1,47 +1,47 @@
-#Project's diary log:
-###<u>13/09/2016:</U>
+# Project's diary log:
+### <u>13/09/2016:</U>
 
 * <b>First meeting with the client</b>
 
  * Meeting with L.D.S's representatives that had presented their G-Scan and described their needs.
 
-###<u>20/09/2016:</U>
+### <u>20/09/2016:</U>
 
 * <b>Team meeting</b>
 
  * We've processed the data and decided to suggest this project 
 
-###<u>27/09/2016:</U>
+### <u>27/09/2016:</U>
 
 * <b>First meeting with our academic guide - Dr. Radel Ben-Av</b>
 
  * We've showed Radel our project's concept and got his approval to run the project
 
-###<u>13/11/2016:</U>
+### <u>13/11/2016:</U>
 
 * <b>Team meeting</b>
 
  * We've chose the features we want to implement and we formulated a tiny proposal
 
-###<u>20/11/2016:</U>
+### <u>20/11/2016:</U>
 
 * <b>Meeting with our academic guide - Dr. Radel Ben-Av</b>
 
  * We've showed Radel our tiny proposal and got instructions and anecdotes for continuing our project's proposal
 
-###<u>27/11/2016:</U>
+### <u>27/11/2016:</U>
 
 * <b>Team meeting</b>
 
  * Project's proposal meeting
 
-###<u>01/12/2016:</U>
+### <u>01/12/2016:</U>
 
 * <b>Team meeting</b>
 
  * Project's proposal meeting - Sprint's design
 
-###<u>04/12/2016:</U>
+### <u>04/12/2016:</U>
 
 * <b>Team meeting</b>
 
@@ -49,7 +49,7 @@
 
 ***
 
-###<u>11/12/2016:</U>
+### <u>11/12/2016:</U>
 
 * <b>Sprint #1 - Starting meeting</b>
 
@@ -60,31 +60,31 @@
 
  * Worked on sprint's tasks
 
-###<u>13/12/2016:</U>
+### <u>13/12/2016:</U>
 
 * <b>Working meeting</b>
 
  * Worked on sprint's tasks
 
-###<u>19/12/2016:</U>
+### <u>19/12/2016:</U>
 
 * <b>Working meeting</b>
 
  * Worked on sprint's tasks
 
-###<u>23/12/2016:</U>
+### <u>23/12/2016:</U>
 
 * <b>Working meeting</b>
 
  * Worked on sprint's tasks
 
-###<u>25/12/2016:</U>
+### <u>25/12/2016:</U>
 
 * <b>Working meeting</b>
 
  * Worked on sprint's tasks
 
-###<u>29/12/2016:</U>
+### <u>29/12/2016:</U>
 
 * <b>Sprint #1 - Summary meeting</b>
 
@@ -94,7 +94,7 @@
 
 ***
 
-###<u>01/01/2017:</U>
+### <u>01/01/2017:</U>
 
 * <b>Sprint #2 - Starting meeting</b>
 
@@ -105,25 +105,25 @@
 
  * Worked on sprint's tasks
 
-###<u>08/01/2017:</U>
+### <u>08/01/2017:</U>
 
 * <b>Working meeting</b>
 
  * Worked on sprint's tasks
 
-###<u>12/01/2017:</U>
+### <u>12/01/2017:</U>
 
 * <b>Working meeting</b>
 
  * Worked on sprint's tasks
 
-###<u>16/01/2017:</U>
+### <u>16/01/2017:</U>
 
 * <b>Working meeting</b>
 
  * Worked on sprint's tasks
 
-###<u>19/01/2017:</U>
+### <u>19/01/2017:</U>
 
 * <b>Sprint #2 - Summary meeting</b>
 
@@ -133,7 +133,7 @@
 
 ***
 
-###<u>22/01/2017:</U>
+### <u>22/01/2017:</U>
 
 * <b>Sprint #3 - Starting meeting</b>
 
@@ -144,13 +144,13 @@
 
  * Worked on sprint's tasks
 
-###<u>28/01/2017:</U>
+### <u>28/01/2017:</U>
 
 * <b>Working meeting</b>
 
  * Worked mainly on database design
 
-###<u>29/01/2017:</U>
+### <u>29/01/2017:</U>
 
 * <b>Meeting with our academic guide - Dr. Radel Ben-Av</b>
 
@@ -160,31 +160,31 @@
 
  * Worked on sprint's tasks
 
-###<u>30/02/2017:</U>
+### <u>30/02/2017:</U>
 
 * <b>Working meeting</b>
 
  * Worked on sprint's tasks
 
-###<u>05/02/2017:</U>
+### <u>05/02/2017:</U>
 
 * <b>Working meeting</b>
 
  * Worked on sprint's tasks
 
-###<u>07/02/2017:</U>
+### <u>07/02/2017:</U>
 
 * <b>Working meeting</b>
 
  * Worked mainly on prototype documentation
 
-###<u>08/02/2017:</U>
+### <u>08/02/2017:</U>
 
 * <b>Working meeting</b>
 
  * Worked mainly on prototype documentation
 
-###<u>10/02/2017:</U>
+### <u>10/02/2017:</U>
 
 * <b>Sprint #3 - Summary meeting</b>
 
