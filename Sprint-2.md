@@ -26,7 +26,7 @@ Points rate are assets by Fibonacci series between 1 and 8
 
 Master SCRUM, Team
 
-##Sprint Result:
+## Sprint Result:
 ### [Link to server code](https://github.com/aryeko/CommandAndControlSystem-LDS/tree/master/Server%20Side)
 
 ## Issue Management:
