@@ -273,10 +273,23 @@
 
 ***
 
-### <u>12/03/2017:</U>
+### <u>02/04/2017:</U>
 
 * <b>Sprint #6 - Starting meeting</b>
 
  * Defined sprint's goal and tasks
  * Presented sprint's plans to the client
  * Split sprint's tasks
+ 
+ ### <u>03/04/2017:</U>
+
+* <b>Working meeting</b>
+
+ * Server running with SSL context
+ 
+### <u>10/04/2017:</U>
+
+* <b>Working meeting</b>
+
+ * Added hash functions
+ 
