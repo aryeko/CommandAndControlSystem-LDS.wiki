@@ -293,3 +293,15 @@
 
  * Added hash functions
  
+ ### <u>17/04/2017:</U>
+
+* <b>Working meeting</b>
+
+ * Updated client app
+ 
+  ### <u>24/04/2017:</U>
+
+* <b>Working meeting</b>
+
+ * Fixed networking issues
+ 
