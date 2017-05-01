@@ -305,3 +305,20 @@
 
  * Fixed networking issues
  
+ ### <u>27/04/2017:</U>
+
+* <b>Sprint #6 - Summary meeting</b>
+
+ * We've updated the client with the progress
+ * Showed the client sprint's product
+ * Got conclusions for the next sprint
+
+***
+
+### <u>01/05/2017:</U>
+
+* <b>Sprint #7 - Starting meeting</b>
+
+ * Defined sprint's goal and tasks
+ * Presented sprint's plans to the client
+ * Split sprint's tasks
