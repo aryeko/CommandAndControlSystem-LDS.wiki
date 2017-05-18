@@ -322,3 +322,31 @@
  * Defined sprint's goal and tasks
  * Presented sprint's plans to the client
  * Split sprint's tasks
+ 
+ ### <u>08/05/2017:</U>
+
+* <b>Working meeting</b>
+
+ * Added more server APIs
+ 
+ ### <u>15/05/2017:</U>
+
+* <b>Working meeting</b>
+
+ * Added functionallity to client side
+ 
+  ### <u>18/05/2017:</U>
+
+* <b>Working meeting</b>
+
+ * More upgrades and fixes to client side
+ 
+ ### <u>18/05/2017:</U>
+
+* <b>Sprint #7 - Summary meeting</b>
+
+ * We've updated the client with the progress
+ * Showed the client sprint's product
+ * Got conclusions for the next sprint
+
+***
