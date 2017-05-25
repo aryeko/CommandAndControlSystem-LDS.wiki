@@ -350,3 +350,23 @@
  * Got conclusions for the next sprint
 
 ***
+
+### <u>21/05/2017:</U>
+
+* <b>Sprint #8 - Starting meeting</b>
+
+ * Defined sprint's goal and tasks
+ * Presented sprint's plans to the client
+ * Split sprint's tasks
+ 
+ ### <u>21/05/2017:</U>
+
+* <b>Working meeting</b>
+
+ * Added more client side functionallity
+ 
+ ### <u>25/05/2017:</U>
+
+* <b>Working meeting</b>
+
+ * Performance upgrades
