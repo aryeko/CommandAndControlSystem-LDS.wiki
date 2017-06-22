@@ -18,4 +18,3 @@
 * Manuals
   * [User Manual](https://github.com/aryeko/CommandAndControlSystem-LDS/wiki/user-manual)
   * [Developer Manual](https://github.com/aryeko/CommandAndControlSystem-LDS/wiki/Developer-Manual)
-* [Project Summary](https://github.com/aryeko/CommandAndControlSystem-LDS/wiki/Project-Summary)
