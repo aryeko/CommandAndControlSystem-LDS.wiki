@@ -370,3 +370,5 @@
 * <b>Working meeting</b>
 
  * Performance upgrades
+
+ ### <u>From the 25/5 we worked every day</U>
