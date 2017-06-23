@@ -10,11 +10,12 @@
   * [Sprint 2 - Server Side Establishment](https://github.com/aryeko/CommandAndControlSystem-LDS/wiki/Sprint-2)
   * [Sprint 3 - Establish Wireless Infrastracture](https://github.com/aryeko/CommandAndControlSystem-LDS/wiki/Sprint-3)
   * [Sprint 4 - Map Feature](https://github.com/aryeko/CommandAndControlSystem-LDS/wiki/Sprint-4)
-  * [Sprint 5 - Substances Combination Algorithm Research](https://github.com/aryeko/CommandAndControlSystem-LDS/wiki/Sprint-5)
-  * [Sprint 6 - Prohibited Combination Feature](https://github.com/aryeko/CommandAndControlSystem-LDS/wiki/Sprint-6)
-  * [Sprint 7 - Location Receivers Integration](https://github.com/aryeko/CommandAndControlSystem-LDS/wiki/Sprint-7)
-  * [Sprint 8 - Trail & Track Source Substance](https://github.com/aryeko/CommandAndControlSystem-LDS/wiki/Sprint-8)
-  * [Sprint 9 - Source Substance Feature](https://github.com/aryeko/CommandAndControlSystem-LDS/wiki/Sprint-9)
+  * [Sprint 5 - Location: Working Area Integration](https://github.com/aryeko/CommandAndControlSystem-LDS/wiki/Sprint-5)
+  * [Sprint 6 - Information Security](https://github.com/aryeko/CommandAndControlSystem-LDS/wiki/Sprint-6)
+  * [Sprint 7 - Substances Combination Algorithm Research](https://github.com/aryeko/CommandAndControlSystem-LDS/wiki/Sprint-7)
+  * [Sprint 8 - Prohibited Combination Feature](https://github.com/aryeko/CommandAndControlSystem-LDS/wiki/Sprint-8)
+  * [Sprint 9 - Taggant Algorithm Feature](https://github.com/aryeko/CommandAndControlSystem-LDS/wiki/Sprint-9)
+
 * Manuals
   * [User Manual](https://github.com/aryeko/CommandAndControlSystem-LDS/wiki/user-manual)
   * [Developer Manual](https://github.com/aryeko/CommandAndControlSystem-LDS/wiki/Developer-Manual)
